@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Shein_by_Ahlam</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Cairo',sans-serif;
+background:#f5ede4;
+overflow-x:hidden;
+color:#4b3425;
+}
+
+/* الخلفية */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top,#ead8c4 0%,transparent 35%),
+radial-gradient(circle at bottom,#d8b89c 0%,transparent 35%);
+z-index:-1;
+}
+
+/* الهيدر */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 20px;
+background:rgba(255,255,255,0.5);
+backdrop-filter:blur(10px);
+border-bottom:1px solid #e7d6c4;
+}
+
+/* اللوجو */
+
+.logo{
+width:60px;
+height:60px;
+border-radius:50%;
+overflow:hidden;
+box-shadow:0 5px 18px rgba(0,0,0,.15);
+border:2px solid #d29033;
+background:rgb(240, 231, 231);
+}
+
+.logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+animation:rotateLogo 10s linear infinite;
+}
+
+@keyframes rotateLogo{
+
+from{
+transform:rotate(0deg);
+}
+
+to{
+transform:rotate(360deg);
+}
+
+}
+
+/* القسم الرئيسي */
+
+.hero{
+text-align:center;
+padding:40px 20px 20px;
+}
+
+.hero h1{
+font-size:42px;
+line-height:1.4;
+font-weight:800;
+color:#4b3425;
+margin-top:20px;
+}
+
+.hero p{
+margin-top:18px;
+font-size:18px;
+line-height:1.8;
+color:#7d6552;
+}
+
+/* اللوجو الرئيسي */
+
+.main-logo{
+width:180px;
+height:180px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+background:rgb(240, 231, 231);
+border:2px solid #d29033;
+}
+
+.main-logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* الأزرار */
+
+.store-buttons{
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:35px;
+}
+
+.store-btn{
+padding:16px 28px;
+border-radius:22px;
+border:2px solid #9b7557;
+background:white;
+font-weight:700;
+font-size:20px;
+color:#6d4c3d;
+}
+
+/* البانر */
+
+.offer-banner{
+width:90%;
+max-width:850px;
+margin:40px auto;
+background:linear-gradient(135deg,#caa46c,#e5c78e);
+padding:28px;
+border-radius:30px;
+font-size:30px;
+font-weight:800;
+text-align:center;
+color:#3d2a1f;
+box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+/* الاشعارات */
+
+.live-box{
+width:92%;
+max-width:900px;
+margin:25px auto;
+background:rgba(255,255,255,.5);
+border:2px solid #ecd0d0;
+border-radius:35px;
+padding:22px;
+display:flex;
+align-items:center;
+gap:18px;
+backdrop-filter:blur(8px);
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.live-dot{
+width:18px;
+height:18px;
+border-radius:50%;
+background:#2fd15a;
+box-shadow:0 0 15px #2fd15a;
+animation:pulse 3s infinite;
+}
+
+.live-content{
+flex:1;
+text-align:right;
+}
+
+.live-name{
+font-size:32px;
+font-weight:800;
+color:#9d1111;
+margin-bottom:5px;
+}
+
+.live-text{
+font-size:22px;
+color:#d16f7d;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+opacity:1;
+}
+
+50%{
+transform:scale(1.2);
+opacity:.7;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+/* الكروت */
+
+.container{
+width:92%;
+max-width:900px;
+margin:auto;
+padding-bottom:70px;
+}
+
+.card{
+background:#fffaf4;
+border:2px solid #dbc1a7;
+border-radius:35px;
+padding:25px;
+margin-bottom:30px;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.card-title{
+font-size:32px;
+font-weight:800;
+text-align:center;
+margin-bottom:10px;
+color:#4b3425;
+}
+
+.card-sub{
+text-align:center;
+color:#8a6d59;
+margin-bottom:25px;
+font-size:18px;
+}
+
+/* الكود */
+
+.code-box{
+border:3px dashed #9b7557;
+padding:30px 20px;
+border-radius:25px;
+text-align:center;
+margin-bottom:25px;
+background:#f8efe6;
+cursor:pointer;
+}
+
+.code{
+font-size:45px;
+font-weight:800;
+letter-spacing:6px;
+color:#6d4c3d;
+}
+
+.code-text{
+margin-top:12px;
+font-size:17px;
+color:#9a7b64;
+}
+
+/* الأزرار */
+
+.buttons{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.btn{
+border:none;
+padding:18px;
+border-radius:22px;
+font-family:'Cairo',sans-serif;
+font-size:22px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.shop-btn{
+background:#6d4c3d;
+color:white;
+}
+
+.copy-btn{
+background:#ead9c7;
+color:#4b3425;
+}
+
+.how-btn{
+background:white;
+border:2px solid #9b7557;
+color:#6d4c3d;
+}
+
+.share-btn{
+background:#f7efe6;
+color:#6d4c3d;
+}
+
+/* واتساب */
+
+.whatsapp{
+display:block;
+margin-top:15px;
+text-align:center;
+padding:18px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:22px;
+font-size:20px;
+font-weight:700;
+}
+
+/* popup */
+
+.popup{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+background:#4b3425;
+color:white;
+padding:18px 28px;
+border-radius:18px;
+display:none;
+z-index:999;
+font-size:18px;
+}
+
+/* popup الاستخدام */
+
+.usage-popup{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.45);
+display:none;
+align-items:center;
+justify-content:center;
+padding:20px;
+z-index:9999;
+backdrop-filter:blur(4px);
+}
+
+.usage-box{
+background:#fffaf4;
+width:100%;
+max-width:430px;
+padding:30px 25px;
+border-radius:30px;
+text-align:center;
+}
+
+.usage-box h2{
+font-size:28px;
+margin-bottom:20px;
+color:#4b3425;
+}
+
+.usage-box p{
+font-size:18px;
+line-height:2;
+color:#7b6555;
+white-space:pre-line;
+}
+
+.close-btn{
+margin-top:25px;
+border:none;
+background:#6d4c3d;
+color:white;
+padding:15px 30px;
+border-radius:18px;
+font-family:'Cairo',sans-serif;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+}
+
+/* footer */
+
+.footer{
+text-align:center;
+padding:30px;
+font-size:15px;
+color:#8a715e;
+}
+
+/* موبايل */
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:33px;
+}
+
+.offer-banner{
+font-size:24px;
+}
+
+.code{
+font-size:35px;
+letter-spacing:3px;
+}
+
+.btn{
+font-size:18px;
+padding:16px;
+}
+
+.live-name{
+font-size:24px;
+}
+
+.live-text{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- popup النسخ -->
+
+<div class="popup" id="popup"></div>
+
+<!-- popup طريقة الاستخدام -->
+
+<div class="usage-popup" id="usagePopup">
+
+<div class="usage-box">
+
+<h2>
+طريقة استخدام الكود
+</h2>
+
+<p id="usageText"></p>
+
+<button class="close-btn"
+onclick="closeUsagePopup()">
+
+إغلاق
+
+</button>
+
+</div>
+
+</div>
+
+<!-- الهيدر -->
+
+<div class="topbar">
+
+<div class="logo">
+
+<img src="c:\Users\ahlam\Downloads\shein ahlam.png" alt="logo">
+
+</div>
+
+<div style="font-size:18px;font-weight:700;color:#6d4c3d;">
+🤎 Shein_by_Ahlam
+</div>
+
+</div>
+
+<!-- القسم الرئيسي -->
+
+<div class="hero">
+
+<div class="main-logo">
+<img src="c:\Users\ahlam\Downloads\shein ahlam.png" alt="main-logo">
+</div>
+
+<h1>
+الخصومات اللي تحتاجيها بكل سهولة ✨
+</h1>
+
+<p>
+أكواد فعالة وعروض مختارة بعناية<br>
+لتجربة تسوق أوفر وأفخم 🤎
+</p>
+
+<p>
+فلسطين - الأردن - دول الخليج
+</p>
+
+<!-- أزرار -->
+
+<div class="store-buttons">
+
+<div class="store-btn">
+SHEIN 🤎
+</div>
+
+<div class="store-btn">
+iHerb 🌿
+</div>
+
+<div class="store-btn">
+Temu 🧡
+</div>
+
+</div>
+
+</div>
+
+<!-- البانر -->
+
+<div class="offer-banner">
+أكواد الخصم المميزة - خصم حتى %60 🔥
+</div>
+
+<!-- الاشعارات -->
+
+<div class="live-box">
+
+<div class="live-dot"></div>
+
+<div class="live-content">
+
+<div class="live-name" id="liveName">
+حلا يوسف
+</div>
+
+<div class="live-text" id="liveText">
+نابلس - فعلت خصم shein ✓
+</div>
+
+</div>
+
+</div>
+
+<!-- الكروت -->
+
+<div class="container" id="container"></div>
+
+<!-- footer -->
+
+<div class="footer">
+© 2026 Shein_by_Ahlam - جميع الحقوق محفوظة
+</div>
+
+<script>
+
+/* الاشعارات */
+
+const liveUsers = [
+
+{
+name:"مريم القيسي",
+text:"بيت لحم - فعلت خصم shein ✓"
+},
+
+{
+name:"فرح البابا",
+text:"حلحول - فعلت خصم shein ✓"
+},
+
+{
+name:"لين أحمد",
+text:"عمّان - فعلت خصم shein ✓"
+},
+
+{
+name:"ياسمين خالد",
+text:"القدس - فعلت خصم shein ✓"
+},
+
+{
+name:"دانا مصطفى",
+text:"طولكرم - فعلت خصم shein ✓"
+},
+
+{
+name:"ميرنا عاصي",
+text:"طرابلس - فعلت خصم shein ✓"
+},
+
+{
+name:"سارة محمد",
+text:"الخليل - فعلت خصم iHerb ✓"
+},
+
+{
+name:"يسرى وليد",
+text:"الزرقاء - فعلت خصم shein ✓"
+},
+
+{
+name:"آية خالد",
+text:"الرياض - فعلت خصم shein ✓"
+},
+
+{
+name:"أحمد لحلوح",
+text:"جنين - فعلت خصم shein ✓"
+},
+
+{
+name:"سارة أيمن",
+text:"العقبة - فعلت خصم shein ✓"
+},
+
+{
+name:"رنا علي",
+text:"دبي - فعلت خصم Temu ✓"
+},
+
+{
+name:"محمد حروب",
+text:"الخليل - فعلت خصم shein ✓"
+},
+
+{
+name:"فاطمة فهد",
+text:"جدة - فعلت خصم Temu ✓"
+},
+
+{
+name:"ميلا إلياس",
+text:"بيروت - فعلت خصم shein ✓"
+}
+
+];
+
+let currentLive = 0;
+
+function changeLive(){
+
+document.getElementById("liveName").innerText =
+liveUsers[currentLive].name;
+
+document.getElementById("liveText").innerText =
+liveUsers[currentLive].text;
+
+currentLive++;
+
+if(currentLive >= liveUsers.length){
+
+currentLive = 0;
+
+}
+
+}
+
+setInterval(changeLive,3000);
+
+/* الأكواد */
+
+const codes = [
+
+{
+title:"كود خصم شي إن 🤎",
+
+subtitle:"خصومات قوية لعملاء فلسطين",
+
+code:" 22947EZ",
+
+shopLink:"https://onelink.shein.com/36/5qu57nuk2txy",
+
+usage:`طريقة استخدام أكواد شي إن ✨
+
+• أنشئي حساب جديد على شي إن
+
+• انسخي الكود وضعيه في خانة البحث داخل التطبيق
+
+• راح تحصلي على باقة كوبونات وخصومات مميزة 🤎
+
+• للتفعيل التلقائي اضغطي على "تسوق الآن" فقط 🛍️`
+},
+
+{ 
+title:"كود خصم شي إن 🤎", 
+subtitle:"خصومات قوية لعملاء الأردن", 
+code:"5K35ED4", 
+shopLink:"https://onelink.shein.com/36/5qu5pd5jgk2p", 
+usage:`طريقة استخدام أكواد شي إن ✨ 
+• أنشئي حساب جديد على شي إن 
+• انسخي الكود وضعيه في خانة البحث داخل التطبيق 
+• راح تحصلي على باقة كوبونات وخصومات مميزة 🤎 
+• للتفعيل التلقائي اضغطي على "تسوق الآن" فقط 🛍️ `
+},
+{ title:"كود خصم شي إن 🤎", 
+subtitle:"خصومات قوية لعملاء دول الخليج", 
+code:"76USRKR", 
+shopLink:"https://onelink.shein.com/36/5qu526jgur31", 
+usage:` استخدام أكواد شي إن طريقة✨ 
+• أنشئي حساب جديد على شي إن 
+• انسخي الكود وضعيه في خانة البحث داخل التطبيق 
+• راح تحصلي على باقة كوبونات وخصومات مميزة 🤎 
+• للتفعيل التلقائي اضغطي على "تسوق الآن" فقط 🛍️ `
+},
+{ 
+  title:"كود خصم iHerb 🌿", 
+subtitle:"خصومات خاصة للحسابات الجديدة", 
+code:"JCO9638", shopLink:"https://www.iherb.com/?pcode=NEW20&dcode=JCO9638", 
+usage:` استخدام خصومات طريقةiHerb ✨ 
+• الخصم مناسب للحسابات الجديدة 
+• التفعيل يتم تلقائيًا من خلال الرابط 
+• فقط اضغطي على "تسوق الآن" 
+• سيتم تطبيق الخصم مباشرة بدون خطوات 🤎`
+ },
+{ title:"كود خصم iHerb 🌿", subtitle:"خصومات خاصة للحسابات القديمة", 
+code:"JCO9638", shopLink:"https://iherb.co/GOLD60?rcode=JCO9638", 
+usage:` استخدام خصومات طريقةiHerb ✨ 
+• الخصم مناسب للحسابات القديمة 
+• التفعيل يتم تلقائيًا من خلال الرابط 
+• فقط اضغطي على "تسوق الآن" 
+• سيتم تطبيق الخصم مباشرة بدون خطوات 🤎`
+ },
+{ title:"كود خصم Temu 🧡", 
+subtitle:"وفرّي أكثر على طلباتك", 
+code:"alj112984", 
+shopLink:"https://www.temu.com/evmlt3mm7oy", 
+usage:` استخدام خصومات طريقةTemu ✨ 
+• اضغطي على "تسوق الآن" 
+• انسخي الكود واكتبيه في خانة البحث داخل التطبيق 
+• استمتعي بخصومات وكوبونات مميزة تصل حتى %30 🤎 `
+}
+];
+
+const whatsappLink =
+"https://wa.me/message/IOXIAFNG5LC2C1";
+
+const container = document.getElementById("container");
+
+/* إنشاء الكروت */
+
+codes.forEach(item=>{
+
+container.innerHTML += `
+
+<div class="card">
+
+<div class="card-title">
+${item.title}
+</div>
+
+<div class="card-sub">
+${item.subtitle}
+</div>
+
+<div class="code-box"
+onclick="copyCode('${item.code}')">
+
+<div class="code">
+${item.code}
+</div>
+
+<div class="code-text">
+اضغط على الكود للنسخ
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="btn shop-btn"
+onclick="window.open('${item.shopLink}','_blank')">
+
+تسوق الآن 🛍️
+
+</button>
+
+<button class="btn how-btn"
+onclick='openUsagePopup(${JSON.stringify(item.usage)})'>
+
+طريقة الاستخدام 📖
+
+</button>
+
+<button class="btn copy-btn"
+onclick="copyCode('${item.code}')">
+
+نسخ الكود 📋
+
+</button>
+
+<button class="btn share-btn"
+onclick="shareCode('${item.code}')">
+
+مشاركة الكود 🔗
+
+</button>
+
+</div>
+
+<a class="whatsapp"
+href="${whatsappLink}"
+target="_blank">
+
+التواصل واتساب 📲
+
+</a>
+
+</div>
+
+`;
+
+});
+
+/* نسخ */
+
+function copyCode(code){
+
+navigator.clipboard.writeText(code);
+
+showPopup("تم نسخ الكود بنجاح 🤎");
+
+}
+
+/* popup */
+
+function showPopup(text){
+
+const popup=document.getElementById("popup");
+
+popup.innerText=text;
+
+popup.style.display="block";
+
+setTimeout(()=>{
+popup.style.display="none";
+},2000);
+
+}
+
+/* مشاركة */
+
+function shareCode(code){
+
+navigator.share({
+title:"كود خصم",
+text:"استخدم هذا الكود: " + code
+});
+
+}
+
+/* popup الاستخدام */
+
+function openUsagePopup(text){
+
+document.getElementById("usagePopup").style.display="flex";
+
+document.getElementById("usageText").innerText=text;
+
+}
+
+function closeUsagePopup(){
+
+document.getElementById("usagePopup").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>
